@@ -1,0 +1,17 @@
+{
+  "name": "QXNELLA",
+  "symbol": "QXN",
+  "description": "QXNELLA (QXN) — a community-oriented digital token on Solana.",
+  "image": "https://raw.githubusercontent.com/mhn-jr/pic-qnel/main/coin-logo-v4.png",
+  "external_url": "https://github.com/mhn-jr/pic-qnel",
+  "attributes": [],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/mhn-jr/pic-qnel/main/coin-logo-v4.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
